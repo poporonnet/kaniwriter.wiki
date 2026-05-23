@@ -29,15 +29,17 @@ kaniwriter が想定している代表的な2つのツールをここでは紹�
 
 プログラミングが初めての方向けに作成され、直感的でわかりやすいUIからmrubyプログラムを作成することができます。
 
-[使い方(外部サイト)](https://www.shimane-oss.org/kani-robo/pdf/KANIROBOT_pg_tool-2025_20250925.pdf)
+[使い方](https://www.shimane-oss.org/kani-robo/pdf/KANIROBOT_pg_tool-2025_20250925.pdf)
 
 ## VSCode( + 拡張機能)
+<img width="400" src="https://github.com/user-attachments/assets/9db51b64-69d6-44f4-b3ae-8dfdc01f21b4" />
 
 VSCodeはプログラムを作成できる無料のエディターツールです。
 
-VSCodeで作成したプログラムを専用の拡張機能を用いてkaniwriterで書き込めるようにします。
+VSCodeで作成したプログラムを、専用の拡張機能を用いてkaniwriterで書き込めるようにします。
 
-[VSCodeの使い方]()
+- [VSCode](https://code.visualstudio.com/)
+- [拡張機能](https://marketplace.visualstudio.com/items?itemName=poporonnet.kaniwriter-vscode)
 
 ## マイコン
 kaniwriterがプログラムを書き込めるマイコンは現在3種類あります
