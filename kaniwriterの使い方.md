@@ -70,8 +70,25 @@ kaniwriterは、ページを開いた時点で "コンパイル" という準備
 
 "書き込みターゲットを選択" をクリックし、プログラムを書き込むマイコンを選択してください。
 
+一度選ぶと、次にkaniwriterを開いと時に同じマイコンがあらかじめ選択されています。
+
 | <img width="273" height="89" alt="image" src="https://github.com/user-attachments/assets/ef361ddb-2ee9-4c7e-948b-c05d34df3891" /> |  <img width="636" height="330" alt="image" src="https://github.com/user-attachments/assets/fe07bf86-9255-4d0b-937b-d500469ee50b" /> |
 |--------|--------|
 
+### マイコンと接続
+
+kaniwriterを開いているPCとマイコンを、USBで接続してください。
+
+接続できたら、青い"接続"ボタンをクリックします。
+
+開いた画面から、接続しているマイコンを選択し、"接続"をクリックしてください。
+
+<img width="535" height="494" alt="image" src="https://github.com/user-attachments/assets/57711115-ac48-4e5a-9be6-d464cb85a201" />
+
+もしここで右下に "ポートを取得できませんでした"と表示された場合、再度接続を試みてください。
+
+適切に接続できると、画面に緑文字で `> try to enter command mode...` と表示されます。
+
+<img width="388" height="480" alt="image" src="https://github.com/user-attachments/assets/0b20319d-7534-488c-90fc-735188ecb61f" />
 
 
