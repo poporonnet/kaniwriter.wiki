@@ -67,3 +67,11 @@ kaniwriterは、ページを開いた時点で "コンパイル" という準備
 |  | smt または VSCodeに戻り、再度実行を行ってください | プログラムの修正を行い、再度実行してください。 <br/> "エラーの詳細を見る"から詳細を確認できます |
 
 ### 書き込むマイコンを選ぶ
+
+"書き込みターゲットを選択" をクリックし、プログラムを書き込むマイコンを選択してください。
+
+| <img width="273" height="89" alt="image" src="https://github.com/user-attachments/assets/ef361ddb-2ee9-4c7e-948b-c05d34df3891" /> |  <img width="636" height="330" alt="image" src="https://github.com/user-attachments/assets/fe07bf86-9255-4d0b-937b-d500469ee50b" /> |
+|--------|--------|
+
+
+
