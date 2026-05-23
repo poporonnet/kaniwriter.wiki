@@ -29,7 +29,7 @@ kaniwriter が想定している代表的な2つのツールをここでは紹�
 
 プログラミングが初めての方向けに作成され、直感的でわかりやすいUIからmrubyプログラムを作成することができます。
 
-[使い方](https://www.shimane-oss.org/kani-robo/pdf/KANIROBOT_pg_tool-2025_20250925.pdf)
+- [使い方](https://www.shimane-oss.org/kani-robo/pdf/KANIROBOT_pg_tool-2025_20250925.pdf)
 
 ## VSCode( + 拡張機能)
 <img width="400" src="https://github.com/user-attachments/assets/9db51b64-69d6-44f4-b3ae-8dfdc01f21b4" />
@@ -41,10 +41,12 @@ VSCodeで作成したプログラムを、専用の拡張機能を用いてkaniw
 - [VSCode](https://code.visualstudio.com/)
 - [拡張機能](https://marketplace.visualstudio.com/items?itemName=poporonnet.kaniwriter-vscode)
 
-## マイコン
+## 書き込むことのできるマイコン
 kaniwriterがプログラムを書き込めるマイコンは現在3種類あります
-- Rboard
-- ESP32
-- Raspberry Pi Pico
+
+| RBoard | ESP32 | Raspberry Pi Pico (RP2040) |
+|--------|--------|--------|
+| <img width="174" height="166" alt="Rboard" src="https://github.com/user-attachments/assets/ba290c4b-8397-4080-b873-5d2e56efa72a" /> |<img width="178" height="166" alt="ESP32" src="https://github.com/user-attachments/assets/50e77013-8e8f-4887-9348-dca7a8c548ae" /> | <img width="180" height="180" alt="rp2040" src="https://github.com/user-attachments/assets/35e164a7-d9a0-47de-b36d-123bcffa1302" /> |
+
 
 ## kaniwriter でプログラムを書き込む
