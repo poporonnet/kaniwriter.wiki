@@ -91,4 +91,7 @@ kaniwriterを開いているPCとマイコンを、USBで接続してくださ�
 
 <img width="388" height="480" alt="image" src="https://github.com/user-attachments/assets/0b20319d-7534-488c-90fc-735188ecb61f" />
 
+この状態で接続しているマイコンのリセットボタンを押すと以下のように表示され、最終的に `+OK mruby/c` と表示されると、プログラムを書き込む準備が整います。
+
+<img width="614" height="607" alt="image" src="https://github.com/user-attachments/assets/683d7bc4-4f16-40f4-a8cd-9ab2cae99de0" />
 
