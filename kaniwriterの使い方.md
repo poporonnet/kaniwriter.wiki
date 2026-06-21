@@ -61,7 +61,7 @@ kaniwriterは、ページを開いた時点で "コンパイル" という準備
 
 もし失敗した場合は、エラーに応じて成功するよう対処してください
 
-| 成功 | 失敗 (書き込むプログラムを見つからない) | 失敗 (プログラムが間違っている) |
+| 成功 | 失敗 (書き込むプログラムが見つからない) | 失敗 (プログラムが間違っている) |
 |--------|--------|--------|
 | <img width="242" height="128" alt="image" src="https://github.com/user-attachments/assets/216e78c9-99f1-4661-9a84-be2c18bb6df5" /> |<img width="248" height="182" alt="image" src="https://github.com/user-attachments/assets/0d6af7d9-1063-40eb-8093-860de580fd2a" /> | <img width="246" height="185" alt="image" src="https://github.com/user-attachments/assets/366b79d7-183e-4137-801b-a6451bc4e3a8" /> |
 |  | smt または VSCodeに戻り、再度実行を行ってください | プログラムの修正を行い、再度実行してください。 <br/> "エラーの詳細を見る"から詳細を確認できます |
