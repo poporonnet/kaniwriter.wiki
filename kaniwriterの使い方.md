@@ -81,6 +81,9 @@ kaniwriterを開いているPCとマイコンを、USBで接続してくださ�
 
 接続できたら、青い"接続"ボタンをクリックします。
 
+<img width="492" height="125" alt="image" src="https://github.com/user-attachments/assets/6fa0010c-d1fe-491d-9667-9649589f9160" />
+
+
 開いた画面から、接続しているマイコンを選択し、"接続"をクリックしてください。
 
 <img width="535" height="494" alt="image" src="https://github.com/user-attachments/assets/57711115-ac48-4e5a-9be6-d464cb85a201" />
@@ -94,4 +97,18 @@ kaniwriterを開いているPCとマイコンを、USBで接続してくださ�
 この状態で接続しているマイコンのリセットボタンを押すと以下のように表示され、最終的に `+OK mruby/c` と表示されると、プログラムを書き込む準備が整います。
 
 <img width="614" height="607" alt="image" src="https://github.com/user-attachments/assets/683d7bc4-4f16-40f4-a8cd-9ab2cae99de0" />
+
+## プログラムの書き込み＆実行
+
+"書き込み" ボタンが有効になっているので、クリックしてプログラムを書き込んでください。
+
+<img width="514" height="148" alt="image" src="https://github.com/user-attachments/assets/ea67d7da-3ee6-4320-b7a7-652a7e16f154" />
+
+ボタンを押して, `+DONE` と表示されたら書き込み完了です。 そのまま実行ボタンをクリックしてプログラムを動かしてみてください！
+
+<img width="271" height="236" alt="image" src="https://github.com/user-attachments/assets/112ec860-0bca-4343-8640-be90786f8551" />
+
+実行後の様子。 "Hello World"を表示するプログラムを書き込んだ例。
+
+<img width="526" height="91" alt="image" src="https://github.com/user-attachments/assets/95cfddee-9cf2-4f27-9e01-e92c3feaf704" />
 
