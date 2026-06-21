@@ -1,6 +1,3 @@
-> **注意**
-> ⚠️ このページは現在作成中です
-
 # kaniwriter とは
 <img src="https://github.com/user-attachments/assets/e4bd59d5-d784-43b9-9a00-1cd27f7d8aa3" width="400" />
 
